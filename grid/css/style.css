@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ddd;
+}
+
+/* ===== PANTALLA INICIAL ===== */
+
+.inicio {
+  min-height: 100vh;
+  background: #444;
+  color: white;
+  padding: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 280px);
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card-img {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card button {
+  padding: 10px 20px;
+  background: #555;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: black;
+}
+
+/* ===== ESTILO GENERAL LAYOUTS ===== */
+
+.layout {
+  width: 80%;
+  height: 400px;
+  margin: 40px auto;
+  display: grid;
+  gap: 5px;
+}
+
+.layout div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border: 1px solid #999;
+}
+
+/* ====================== */
+/* LAYOUT 1 */
+/* ====================== */
+
+.layout1 {
+  grid-template-columns: 120px 1fr 120px;
+  grid-template-rows: 60px 1fr 1fr 60px;
+  grid-template-areas:
+    "cabecera cabecera cabecera"
+    "l1 cuerpo r1"
+    "l2 cuerpo r1"
+    "pie pie pie";
+}
+
+.layout1 .cabecera { grid-area: cabecera; background: #ccc; }
+.layout1 .l1 { grid-area: l1; background: #eee; }
+.layout1 .l2 { grid-area: l2; background: #ddd; }
+.layout1 .cuerpo { grid-area: cuerpo; background: #bbb; }
+.layout1 .r1 { grid-area: r1; background: #eee; }
+.layout1 .pie { grid-area: pie; background: #ccc; }
+
+/* ====================== */
+/* LAYOUT 2 */
+/* ====================== */
+
+.layout2 {
+  grid-template-columns: 150px 1fr 150px;
+  grid-template-rows: 60px 1fr 60px;
+  grid-template-areas:
+    "cabecera cabecera cabecera"
+    "l1 cuerpo r1"
+    "pie pie pie";
+}
+
+.layout2 .cabecera { grid-area: cabecera; background: #ccc; }
+.layout2 .l1 { grid-area: l1; background: #eee; }
+.layout2 .cuerpo { grid-area: cuerpo; background: #bbb; }
+.layout2 .r1 { grid-area: r1; background: #ddd; }
+.layout2 .pie { grid-area: pie; background: #ccc; }
+
+/* ====================== */
+/* LAYOUT 3 */
+/* ====================== */
+
+.layout3 {
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 60px 1fr 60px;
+  grid-template-areas:
+    "cabecera cabecera cabecera"
+    "l1 cuerpo r1"
+    "pie pie pie";
+}
+
+.layout3 .cabecera { grid-area: cabecera; background: #ccc; }
+.layout3 .l1 { grid-area: l1; background: #eee; }
+.layout3 .cuerpo { grid-area: cuerpo; background: #bbb; }
+.layout3 .r1 { grid-area: r1; background: #ddd; }
+.layout3 .pie { grid-area: pie; background: #ccc; }
+
+/* ====================== */
+/* LAYOUT 4 */
+/* ====================== */
+
+.layout4 {
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 60px 1fr 1fr 60px;
+  grid-template-areas:
+    "cabecera cabecera"
+    "l1 cuerpo"
+    "l1 r1"
+    "pie pie";
+}
+
+.layout4 .cabecera { grid-area: cabecera; background: #ccc; }
+.layout4 .l1 { grid-area: l1; background: #eee; }
+.layout4 .cuerpo { grid-area: cuerpo; background: #bbb; }
+.layout4 .r1 { grid-area: r1; background: #ddd; }
+.layout4 .pie { grid-area: pie; background: #ccc; }
+
